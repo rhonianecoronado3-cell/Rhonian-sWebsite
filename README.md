@@ -7,7 +7,7 @@
 <body>
     <h1>About my Sports</h1>
     <h2><i>"Sepak Takraw"</i></h2>
-    <img src="images.jpg" alt="sepak"> 
+    ![images](https://github.com/user-attachments/assets/57d555ae-cf1b-4aa6-aa88-bee587ea75dd) 
     <div style="background-color: tomato; width:100px; height: auto; font-size: 20px;">
     <h3>Position</h3>
     <p>Tekong</p>
