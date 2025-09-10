@@ -1,10 +1,8 @@
-# Rhonian-sWebsite![images](https://github.com/user-attachments/assets/7047330e-8b72-410c-aac7-1e3c3c7ae731)
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rhoniane Website</title>
 </head>
 <body>
     <h1>About my Sports</h1>
