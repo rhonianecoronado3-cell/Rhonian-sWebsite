@@ -1,5 +1,3 @@
-
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,7 +6,6 @@
 <body>
     <h1>About my Sports</h1>
     <h2><i>"Sepak Takraw"</i></h2>
-    <img src="images.jpg" alt="sepak"> 
     <div style="background-color: tomato; width:100px; height: auto; font-size: 20px;">
     <h3>Position</h3>
     <p>Tekong</p>
